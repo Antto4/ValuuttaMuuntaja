@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/EuroInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Syötä eurot"
+        android:inputType="numberDecimal"/>
+
+    <Button
+        android:id="@+id/USDButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Muunna dollareiksi"/>
+
+    <Button
+        android:id="@+id/GDPButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Muunna punniksi"/>
+
+    <TextView
+        android:id="@+id/ResultText"
+        android:layout_width="match_parent"
+        android:layout_height="115dp"
+        android:paddingTop="20dp"
+        android:text="Tulos"
+        android:textSize="24sp" />
+
+</LinearLayout>
